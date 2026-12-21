@@ -1,0 +1,8 @@
+[
+  { "id": "1", "title": "Web Development Workshop", "category": "Workshop", "date": "2027-01-12", "venue": "CS Lab 3", "description": "A hands-on workshop on building modern web applications with Next.js and React." },
+  { "id": "2", "title": "Annual Sports Gala", "category": "Sports", "date": "2027-01-20", "venue": "University Sports Ground", "description": "Cricket, football and athletics competitions between all departments." },
+  { "id": "3", "title": "AI and Society Seminar", "category": "Seminar", "date": "2027-02-03", "venue": "Main Auditorium", "description": "Guest speakers discuss the impact of artificial intelligence on education and jobs." },
+  { "id": "4", "title": "Programming Competition", "category": "Competition", "date": "2027-02-15", "venue": "CS Lab 1", "description": "A three-hour team coding contest with prizes for the top three teams." },
+  { "id": "5", "title": "Career Fair", "category": "Seminar", "date": "2027-03-01", "venue": "Convocation Hall", "description": "Meet software houses and companies offering internships and jobs." },
+  { "id": "6", "title": "Cloud Deployment Workshop", "category": "Workshop", "date": "2027-03-10", "venue": "CS Lab 2", "description": "Learn how to deploy applications on Vercel and other cloud platforms." }
+]
